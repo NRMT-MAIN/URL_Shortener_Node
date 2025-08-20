@@ -9,10 +9,10 @@ export interface IUrl extends Document {
 }
 
 const urlSchema  = new Schema<IUrl>({
-    originalURL : { type : "String" , required : true} , 
+    originalURL : { type : String , required : true} , 
     shortURL: { type: String, required: true, unique: true, index: true },
     clicks: { type: Number, default: 0 }
-} , {timestamps : true}) ; 
+}, {timestamps : true}) ; 
 
 urlSchema.index({ createdAt: -1});
 

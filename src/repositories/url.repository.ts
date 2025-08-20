@@ -2,8 +2,8 @@ import { IUrl, Url } from "../models/url.model";
 
 
 export interface CreateUrl {
-    originalUrl: string;
-    shortUrl: string;
+    originalURL: string ;
+    shortURL: string ; 
 }
 
 export interface UrlStats {
@@ -28,8 +28,8 @@ export class UrlRepository {
     async findAll() {
         const urls = await Url.find().select({
             _id: 1,
-            originalUrl: 1,
-            shortUrl: 1,
+            originalURL: 1,
+            shortURL: 1,
             clicks: 1,
             createdAt: 1,
             updatedAt: 1
@@ -56,8 +56,8 @@ export class UrlRepository {
     async findStatsByShortUrl(shortUrl: string): Promise<UrlStats | null> {
         const url = await Url.findOne({ shortUrl }).select({
             _id: 1,
-            originalUrl: 1,
-            shortUrl: 1,
+            originalURL: 1,
+            shortURL: 1,
             clicks: 1,
             createdAt: 1,
             updatedAt: 1

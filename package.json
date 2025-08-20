@@ -17,9 +17,11 @@
     "typescript": "^5.9.2"
   },
   "dependencies": {
+    "@trpc/server": "^11.4.4",
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "mongoose": "^8.17.2",
-    "redis": "^5.8.1"
+    "redis": "^5.8.1",
+    "zod": "^4.0.17"
   }
 }

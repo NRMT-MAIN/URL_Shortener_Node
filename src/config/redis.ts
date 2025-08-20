@@ -16,6 +16,7 @@ redisClient.on("success" , () => {
 export async function initRedis() {
     try {
         await redisClient.connect();
+        console.log("Redis connected!")
     } catch (error) {
         console.error("Redis connection error", error);
         throw error;
